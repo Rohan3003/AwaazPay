@@ -14,7 +14,7 @@
 
 | Speak | PIN | Done |
 |---|---|---|
-| ![Speak](speak.png)!| ![PIN](pin.png) | ![Done]!(done.png) |
+| ![Speak](images/speak.png)!| ![PIN](images/pin.png) | ![Done]!(images/done.png) |
 
 ---
 
